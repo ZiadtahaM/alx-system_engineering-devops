@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>alx-system_engineering-devops</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>alx-system_engineering-devops</h1>
+<p class="desc">ALX shell scripting, permissions, redirections and process environment exercises</p>
+
+<article><h1>ALX System Engineering &amp; DevOps Foundations</h1>
+<p>POSIX shell scripting, file system permission management, input/output redirections, and process environment expansions.</p>
+<div class="highlight highlight-source-mermaid"><pre class="notranslate"><span class="pl-k">graph</span> <span class="pl-c1">TD</span>
+    <span class="pl-ent">CLI</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>User Command Line / Shell<span class="pl-pds"><span class="pl-sg">]</span></span></span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Parser</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>Command Parser &amp; Tokenizer<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Parser</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Env</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>Variable Expansions: PATH, HOME, Custom<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Parser</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Redir</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>I/O Redirections: stdin 0, stdout 1, stderr 2<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Parser</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Perms</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>File System Permissions: chmod, chown, SUID<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Redir</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Pipes</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>IPC Pipelines: '|'<span class="pl-pds"><span class="pl-sg">]</span></span></span></pre></div>
+<h2>Module Overview</h2>
+<ul>
+<li><strong><code class="notranslate">0x00-shell_basics</code></strong>: Core POSIX navigation, inode inspection, directory trees, and file lifecycle commands.</li>
+<li><strong><code class="notranslate">0x01-shell_permissions</code></strong>: Octal and symbolic permission manipulation (<code class="notranslate">chmod</code>), ownership reassignment (<code class="notranslate">chown</code>), and privilege escalation security boundaries.</li>
+<li><strong><code class="notranslate">0x02-shell_redirections</code></strong>: Standard streams management (<code class="notranslate">&lt;</code>, <code class="notranslate">&gt;</code>, <code class="notranslate">&gt;&gt;</code>, <code class="notranslate">2&gt;</code>, <code class="notranslate">&amp;&gt;</code>), pipeline composition (<code class="notranslate">|</code>), and stream filters (<code class="notranslate">grep</code>, <code class="notranslate">tr</code>, <code class="notranslate">sort</code>, <code class="notranslate">uniq</code>).</li>
+<li><strong><code class="notranslate">0x03-shell_variables_expansions</code></strong>: Shell parameters, environment inheritance, subshell execution, and arithmetic expansions (<code class="notranslate">$((...))</code>).</li>
+</ul>
+<h2>Standards</h2>
+<p>All scripts are written in standard Bourne/POSIX shell or Bash with strict shebang declarations (<code class="notranslate">#!/bin/bash</code>) and execute without warnings under <code class="notranslate">shellcheck</code>.</p></article>
+<footer><a href="https://github.com/ZiadtahaM/alx-system_engineering-devops">View on GitHub</a></footer>
+</main></body></html>
